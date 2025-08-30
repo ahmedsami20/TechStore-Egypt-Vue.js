@@ -1,0 +1,21 @@
+{
+  "name": "vue-ecommerce-lab",
+  "version": "1.0.0",
+  "description": "Vue.js E-commerce Lab Project",
+  "main": "main.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "serve": "vue-cli-service serve"
+  },
+  "dependencies": {
+    "vue": "^3.3.4",
+    "bootstrap": "^5.3.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^4.2.3",
+    "vite": "^4.4.5",
+    "@vue/cli-service": "~5.0.0"
+  }
+}
